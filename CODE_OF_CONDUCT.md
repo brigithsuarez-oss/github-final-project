@@ -22,7 +22,7 @@ Examples of unacceptable behavior by participants include:
 * Publishing others' private information, such as a physical or electronic address, without explicit permission
 * Other conduct which could reasonably be considered inappropriate in a professional setting
 
-## Our Responsibilities
+## Enforcement Responsibilities
 
 Project maintainers are responsible for clarifying the standards of acceptable behavior and are expected to take appropriate and fair corrective action in response to any instances of unacceptable behavior.
 
@@ -37,6 +37,15 @@ This Code of Conduct applies both within project spaces and in public spaces whe
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project maintainer, @brigithsuarez-oss, through the available private contact methods on their GitHub profile. Please do not disclose sensitive reports publicly. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances. The project team is obligated to maintain confidentiality with regard to the reporter of an incident. Further details of specific enforcement policies may be posted separately.
 
 Project maintainers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's leadership.
+
+## Enforcement Guidelines
+
+Maintainers will apply corrective actions proportionate to the severity and impact of the violation, including:
+
+1. Correction: a private warning explaining the violation and expected change.
+2. Warning: a formal warning and specified restrictions on interaction.
+3. Temporary Ban: a time-limited suspension from community participation.
+4. Permanent Ban: removal from community participation for severe or repeated violations.
 
 ## Attribution
 
